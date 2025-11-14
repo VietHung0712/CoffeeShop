@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|d:\\visual studio c#\\window_form\\coffeeshop-main\\coffee_shop\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|solutionrelative:coffee_shop\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|d:\\visual studio c#\\window_form\\coffeeshop-main\\coffee_shop\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|solutionrelative:coffee_shop\\homepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|d:\\visual studio c#\\window_form\\coffeeshop-main\\coffee_shop\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|solutionrelative:coffee_shop\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|d:\\visual studio c#\\window_form\\coffeeshop-main\\coffee_shop\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|solutionrelative:coffee_shop\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|d:\\visual studio c#\\window_form\\coffeeshop-main\\coffee_shop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|solutionrelative:coffee_shop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|d:\\visual studio c#\\window_form\\coffeeshop-main\\coffee_shop\\homepage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|solutionrelative:coffee_shop\\homepage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|d:\\visual studio c#\\window_form\\coffeeshop-main\\coffee_shop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|solutionrelative:coffee_shop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\coffee_shop\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6F03EE8-F5AD-4AD8-BCBA-EE674114332E}|Coffee_Shop\\Coffee_Shop.csproj|solutionrelative:coffee_shop\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Login.cs",
+              "RelativeDocumentMoniker": "Coffee_Shop\\Login.cs",
+              "ToolTip": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Login.cs [Design]",
+              "RelativeToolTip": "Coffee_Shop\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:22:47.197Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Program.cs",
+              "RelativeDocumentMoniker": "Coffee_Shop\\Program.cs",
+              "ToolTip": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Program.cs",
+              "RelativeToolTip": "Coffee_Shop\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:22:18.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomePage.Designer.cs",
+              "DocumentMoniker": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\HomePage.Designer.cs",
+              "RelativeDocumentMoniker": "Coffee_Shop\\HomePage.Designer.cs",
+              "ToolTip": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\HomePage.Designer.cs",
+              "RelativeToolTip": "Coffee_Shop\\HomePage.Designer.cs",
+              "ViewState": "AgIAABQCAAAAAAAAAADgvyICAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:24:03.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomePage.cs",
+              "DocumentMoniker": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\HomePage.cs",
+              "RelativeDocumentMoniker": "Coffee_Shop\\HomePage.cs",
+              "ToolTip": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\HomePage.cs",
+              "RelativeToolTip": "Coffee_Shop\\HomePage.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwGoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:15:03.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomePage.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\HomePage.cs",
+              "RelativeDocumentMoniker": "Coffee_Shop\\HomePage.cs",
+              "ToolTip": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\HomePage.cs [Design]",
+              "RelativeToolTip": "Coffee_Shop\\HomePage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:15:01.334Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Form1.cs",
+              "RelativeDocumentMoniker": "Coffee_Shop\\Form1.cs",
+              "ToolTip": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Form1.cs [Design]",
+              "RelativeToolTip": "Coffee_Shop\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T02:14:47.982Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Login.cs",
+              "RelativeDocumentMoniker": "Coffee_Shop\\Login.cs",
+              "ToolTip": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Login.cs",
+              "RelativeToolTip": "Coffee_Shop\\Login.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:28:13.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Resources.Designer.cs",
+              "DocumentMoniker": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Properties\\Resources.Designer.cs",
+              "RelativeDocumentMoniker": "Coffee_Shop\\Properties\\Resources.Designer.cs",
+              "ToolTip": "D:\\Visual Studio C#\\Window_Form\\CoffeeShop-main\\Coffee_Shop\\Properties\\Resources.Designer.cs",
+              "RelativeToolTip": "Coffee_Shop\\Properties\\Resources.Designer.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAvwCgAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:27:52.719Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
